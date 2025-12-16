@@ -4,7 +4,7 @@ Public perception analysis of immunization across Nigerian social media platform
 
 ---
 
-## 📑 Table of Contents
+## Table of Contents
 
 - [Overview](#-overview)
 - [Key Findings](#-key-findings)
@@ -18,7 +18,7 @@ Public perception analysis of immunization across Nigerian social media platform
 
 ---
 
-## 📋 Overview
+##  Overview
 
 This project presents a comprehensive baseline sentiment analysis of vaccine-related conversations on Nigerian social media platforms. Over **45,000 posts** were collected and analyzed from Facebook, Twitter/X, Instagram, TikTok, and blogs spanning 2008-2025.
 
@@ -32,7 +32,7 @@ This project presents a comprehensive baseline sentiment analysis of vaccine-rel
 
 ---
 
-## 🎯 Key Findings
+##  Key Findings
 
 - **Positive Sentiment**: 56.6% (17,756 posts)
 - **Negative Sentiment**: 40.3% (12,644 posts)
@@ -46,7 +46,7 @@ This project presents a comprehensive baseline sentiment analysis of vaccine-rel
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 Immuniwatch_baseline_analysis/
@@ -80,7 +80,7 @@ Immuniwatch_baseline_analysis/
 
 ---
 
-## 📊 Dataset
+##  Dataset
 
 ### Data Sources
 - Twitter/X, Facebook, Instagram, TikTok, and Blogs
@@ -93,7 +93,7 @@ Immuniwatch_baseline_analysis/
 
 ---
 
-## 🔬 Methodology
+## Methodology
 
 ### Sentiment Analysis
 **Model**: `lxyuan/distilbert-base-multilingual-cased-sentiments-student`
@@ -114,7 +114,7 @@ Immuniwatch_baseline_analysis/
 
 ---
 
-## 💻 Usage
+##  Usage
 
 All analysis was performed using Jupyter Notebooks. To explore the analysis:
 
@@ -135,20 +135,14 @@ jupyter notebook
 
 ---
 
-## 📈 Main Recommendations
 
-1. **Trust-Building**: Partner with community leaders and local healthcare providers
-2. **Targeted Messaging**: Develop geographically specific campaigns
-3. **Empathetic Communication**: Address safety fears with evidence
-4. **Amplify Positive Voices**: Support pro-vaccine advocates
-5. **Rapid Response**: Monitor and counter misinformation quickly
 
 ---
 
 ## 👥 Contributors
+- **ML Engineer** - Tolulope Olowolaju
+- **Contributors** - AI & Social Informatics Team
 
-- **AHFIDAILabs** - AI & Social Informatics Team
-- **tolubass** - Tolulope Olowolaju
 
 ---
 
